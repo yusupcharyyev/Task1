@@ -1,0 +1,15 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <ItemGroup>
+    <ProjectReference Include="..\Task1.Domain\Task1.Domain.csproj" />
+  </ItemGroup>
+
+  <PropertyGroup>
+    <TargetFramework>net9.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <AssemblyName>Task1.Application</AssemblyName>
+    <PackageId>Task1.Application</PackageId>
+    <RootNamespace>Task1</RootNamespace>
+  </PropertyGroup>
+
+</Project>
